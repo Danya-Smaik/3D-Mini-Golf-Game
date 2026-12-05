@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="golfgame.vcxproj" Id="2bab4b0c-64ab-4a12-bd5d-a2f2918cd482" />
+</Solution>
